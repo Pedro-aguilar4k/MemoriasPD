@@ -1,0 +1,68 @@
+<svg width="800" height="300" viewBox="0 0 800 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0E0E0;stop-opacity:1" />
+    </linearGradient>
+    
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+  
+  <!-- Background subtle decoration -->
+  <rect width="800" height="300" fill="transparent"/>
+  
+  <!-- Decorative heart element -->
+  <g opacity="0.15">
+    <path d="M 400 80 C 400 60, 420 50, 430 50 C 445 50, 450 60, 450 70 C 450 60, 455 50, 470 50 C 480 50, 500 60, 500 80 C 500 110, 450 140, 450 140 C 450 140, 400 110, 400 80 Z" fill="#E50914"/>
+  </g>
+  
+  <!-- Main text: Pedro & Danielle -->
+  <text x="400" y="180" 
+        font-family="'Bebas Neue', 'Arial Black', sans-serif" 
+        font-size="110" 
+        font-weight="900"
+        text-anchor="middle" 
+        fill="url(#textGradient)"
+        filter="url(#shadow)"
+        letter-spacing="4">
+    PEDRO & DANIELLE
+  </text>
+  
+  <!-- Decorative underline accent -->
+  <line x1="250" y1="200" x2="550" y2="200" 
+        stroke="#E50914" 
+        stroke-width="3" 
+        opacity="0.7"/>
+  
+  <!-- Small hearts decoration -->
+  <g opacity="0.8">
+    <path d="M 230 195 L 232 191 L 234 195 L 238 195 L 235 198 L 236 202 L 232 199 L 228 202 L 229 198 L 226 195 Z" 
+          fill="#E50914" 
+          transform="scale(0.6)"/>
+    <path d="M 900 195 L 902 191 L 904 195 L 908 195 L 905 198 L 906 202 L 902 199 L 898 202 L 899 198 L 896 195 Z" 
+          fill="#E50914" 
+          transform="scale(0.6)"/>
+  </g>
+  
+  <!-- Subtle romantic tagline -->
+  <text x="400" y="240" 
+        font-family="'Georgia', serif" 
+        font-size="24" 
+        font-style="italic"
+        text-anchor="middle" 
+        fill="#B3B3B3"
+        opacity="0.9"
+        letter-spacing="2">
+    Uma História de Amor
+  </text>
+</svg>
